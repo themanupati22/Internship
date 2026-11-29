@@ -1,0 +1,134 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register | Secure Digital File Protection and Authenticity Verification System</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="auth-page">
+
+<header class="main-header">
+
+    <a href="index.html" class="logo-area">
+
+        <div class="logo-box">
+            SV
+        </div>
+
+        <div class="logo-text">
+            Secure Protection
+        </div>
+
+    </a>
+
+</header>
+
+
+<main class="auth-container">
+
+    <div class="auth-card">
+
+        
+
+        <h1>
+            Create Account
+        </h1>
+
+        <p>
+            Register to start using Secure Protection.
+        </p>
+
+
+        <form id="registerForm">
+
+            <label>
+                Full Name
+
+                <input
+                    type="text"
+                    id="registerName"
+                    placeholder="Enter your name"
+                    required>
+
+            </label>
+
+
+            <label>
+                Email Address
+
+                <input
+                    type="email"
+                    id="registerEmail"
+                    placeholder="Enter your email"
+                    required>
+
+            </label>
+
+
+            <label>
+                Password
+
+                <input
+                    type="password"
+                    id="registerPassword"
+                    minlength="6"
+                    placeholder="Create a password"
+                    required>
+
+            </label>
+
+
+            <label>
+                Confirm Password
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    minlength="6"
+                    placeholder="Confirm your password"
+                    required>
+
+            </label>
+
+
+            <button
+                type="submit"
+                class="auth-button">
+
+                Create Account
+
+            </button>
+
+        </form>
+
+
+        <div id="registerMessage"></div>
+
+
+        <p class="auth-footer">
+
+            Already have an account?
+
+            <a href="login.html">
+                Login
+            </a>
+
+        </p>
+
+    </div>
+
+</main>
+
+
+<script src="js/auth.js"></script>
+
+</body>
+</html>
+

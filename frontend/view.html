@@ -1,0 +1,35 @@
+﻿<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Secure Viewer | Secure Digital File Protection and Authenticity Verification System</title><link rel="stylesheet" href="css/style.css"><style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Inter,Segoe UI,Arial,sans-serif;background:linear-gradient(135deg,#eef3fb,#f8faff);color:#10213f;padding:28px 18px}
+body>div,main,.viewer-container,.viewer-card,.container{max-width:900px;margin:0 auto}
+h1{font-size:34px!important;font-weight:750!important;letter-spacing:-1px;margin:0 0 8px!important;color:#10213f}
+h1::before{content:"🔐";font-size:24px;margin-right:12px}
+p{color:#60708b}
+input[type=password],input[type=text]{width:100%!important;height:58px!important;padding:0 18px!important;border:1px solid #d5deed!important;border-radius:12px!important;background:#fff!important;font-size:16px!important;outline:none!important;transition:.2s}
+input[type=password]:focus,input[type=text]:focus{border-color:#3158d8!important;box-shadow:0 0 0 4px rgba(49,88,216,.10)!important}
+button{border:0!important;border-radius:12px!important;background:#3158d8!important;color:#fff!important;font-weight:700!important;font-size:16px!important;padding:15px 28px!important;cursor:pointer!important;box-shadow:0 8px 20px rgba(49,88,216,.20)!important;transition:.2s!important}
+button:hover{transform:translateY(-2px);background:#2449c5!important;box-shadow:0 12px 25px rgba(49,88,216,.28)!important}
+iframe,video,img,object,embed{max-width:100%;border-radius:14px}
+.viewer-card,.viewer-container,main{background:#fff;border:1px solid #dce4f0;border-radius:22px;box-shadow:0 20px 55px rgba(30,55,95,.10);padding:30px}
+.viewer-header{text-align:center;margin-bottom:30px}
+.file-id{display:inline-block;margin-top:8px;padding:8px 14px;border-radius:999px;background:#eef3ff;color:#3158d8;font-size:14px;font-weight:700;border:1px solid #d7e1ff}
+.viewer-security{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px 0 30px}
+.viewer-security span{padding:8px 13px;border-radius:8px;background:#f5f8fc;border:1px solid #e2e8f1;color:#52627c;font-size:13px;font-weight:600}
+.viewer-access{max-width:720px;margin:0 auto 24px;padding:25px;background:#f8faff;border:1px solid #e1e7f2;border-radius:16px}
+.viewer-access label{display:block;font-weight:700;margin-bottom:9px;color:#243657}
+.viewer-access button{display:block;margin:15px auto 0}
+.viewer-content{min-height:330px;background:#f7f9fc;border:1px solid #d9e1ec;border-radius:16px;padding:20px;overflow:hidden}
+.viewer-content:empty::before{content:"Secure content will appear here after password verification";display:flex;align-items:center;justify-content:center;min-height:280px;color:#8a98ad;font-size:15px}
+@media(max-width:700px){body{padding:15px 10px}.viewer-card,.viewer-container,main{padding:24px 16px}h1{font-size:32px!important}.viewer-content{min-height:350px}}
+</style></head>
+<body><header><div class="brand">ðŸ” Secure Protection</div><nav><a href="index.html">Home</a><a href="verify.html">Verify</a></nav></header>
+<main class="page"><div class="card viewer"><h1>Secure Viewer</h1><div class="viewer-security"><span>🔒 AES-256-GCM</span><span>🛡 Protected Access</span><span>✓ Integrity Verified</span></div><p id="fileLabel" class="muted"></p>
+<form id="openForm"><input id="password" type="password" placeholder="Enter access password" required><button class="btn primary">Open Secure Content</button></form>
+<div id="viewer"></div><div class="notice">Viewing is provided in-browser. Browser-level restrictions cannot prevent screenshots or recordings made using another device.</div></div></main>
+<script src="js/viewer.js"></script></body></html>
+
+
+
+
+

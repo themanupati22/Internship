@@ -1,0 +1,88 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Secure File | Secure Digital File Protection and Authenticity Verification System</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<div class="brand">Secure Protection</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="upload.html">Secure File</a>
+<a href="verify.html">Verify</a>
+</nav>
+</header>
+
+<main class="page">
+
+<div class="secure-workspace">
+
+    <section class="upload-panel card">
+
+        <h1>Secure a File</h1>
+
+        <p class="muted">
+            Upload an image, document, video, or supported file.
+        </p>
+
+        <form id="uploadForm">
+
+            <label>
+                Choose file
+                <input id="file" type="file" required>
+            </label>
+
+            <label>
+                Access password
+                <input
+                    id="password"
+                    type="password"
+                    minlength="4"
+                    placeholder="Create a password"
+                    required>
+            </label>
+
+            <button class="btn primary" type="submit">
+                Encrypt & Create Secure URL
+            </button>
+
+        </form>
+
+        <div id="fileResult"></div>
+
+    </section>
+
+
+    <aside id="result" class="certificate-area">
+
+        <div class="empty-certificate">
+
+            <div class="empty-icon">
+                SV
+            </div>
+
+            <h2>Authenticity Certificate</h2>
+
+            <p>
+                Your certificate will appear here
+                after the file is secured.
+            </p>
+
+        </div>
+
+    </aside>
+
+</div>
+
+</main>
+
+<script src="js/upload.js"></script>
+
+</body>
+</html>
